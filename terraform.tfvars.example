@@ -1,0 +1,7 @@
+traffic_distribution = "split"
+
+# Optional deployment sizing
+enable_blue_deployment  = true
+blue-instance-count     = 2
+enable_green_deployment = true
+green-instance-count    = 2

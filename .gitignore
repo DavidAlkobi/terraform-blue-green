@@ -1,0 +1,29 @@
+# Local Terraform directories
+.terraform/
+
+# Terraform state files may contain account IDs, resource attributes, and other sensitive data.
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files can contain sensitive values.
+*.tfplan
+tfplan
+
+# Variable files can contain environment-specific or sensitive values.
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files are intended for local use only.
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration
+.terraformrc
+terraform.rc
